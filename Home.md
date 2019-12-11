@@ -1,4 +1,6 @@
-Welcome to the proteusdevice wiki!
+# Welcome to the proteusdevice wiki!
+
+![Proteus Device](https://raw.githubusercontent.com/xxlsec/proteusdevice/master/proteus2.png)
 
 This repository contains documentation for Proteus mobile device, which is not a phone. 
 
