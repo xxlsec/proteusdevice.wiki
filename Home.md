@@ -4,9 +4,22 @@
 
 This repository contains documentation for Proteus mobile device, which is not a phone. 
 
-We open up project, background and goals by adding information to this wiki and repository. 
+* Device flyer [PDF](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusDevice.pdf)
+* Specifications [PDF](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusHardware.pdf)
 
-## Q&A
+## Introduction
+
+Proteus is a internal project name for Privecall family of devices. We decided go public with the design and offer it to industrial developers to check things out. Projects with this platform has been targeted towards critical infrastructure/industrial/medical/information security – where consumer platforms are unable to support required features and computational freedom.
+
+## Use cases
+
+We will expand visibility through our github account to use cases, where we explore what we’ve been doing with our platform. Since projects and customers are partly confidential, we need strip some details to minimum but still – it should give you big picture. 
+
+## Multi-party protocol
+
+Most of the use cases and solutions are based around our multi-party protocol, which provides some unique possibilities to authentication, integrity, confidentially and privacy. Between multiple parties.
+
+# Q&A
 
 **Q: “Is this in development still?”**
 
