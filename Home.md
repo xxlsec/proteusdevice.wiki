@@ -38,7 +38,7 @@ A: There are ways to connect and transfer data over Ethernet and Wifi. There is 
 
 **Q: “Does it have LTE?”** 
 
-A: No it does not have LTE (or any other cellular connectivity). It does have Ethernet on system connector and adding communication via it is possible. However “proteusdevice” is a version we currently chose to be publicly available. Absense of LTE should give you some vibes of OPSEC is important to you.
+A: No it does not have LTE (or any other cellular connectivity). It does have Ethernet on system connector and adding communication via it is possible. However “proteusdevice” is a version we currently chose to be publicly available. Absense of LTE should give you some vibes if OPSEC is important to you.
 
 **Q: “8gb of storage is too small.”**
 
