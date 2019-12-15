@@ -4,8 +4,11 @@
 
 This repository contains documentation for Proteus mobile device, which is not a phone. 
 
+* [Use cases](https://github.com/xxlsec/proteusdevice/wiki/Use-cases)
 * Device flyer [PDF](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusDevice.pdf)
 * Specifications [PDF](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusHardware.pdf)
+* [Twitter](https://twitter.com/xxlsec)
+* [Reddit thread](https://www.reddit.com/r/linux_devices/comments/e1bxzo/linux_kernel_540_on_our_ethernet_equipped_mobile/)
 
 ## Introduction
 
@@ -13,7 +16,7 @@ Proteus is a internal project name for Privecall family of devices. We decided g
 
 ## Use cases
 
-We will expand visibility through our github account to use cases, where we explore what we’ve been doing with our platform. Since projects and customers are partly confidential, we need strip some details to minimum but still – it should give you big picture. 
+We will expand visibility through our github account to use cases, where we explore what we’ve been doing with our platform. Since projects and customers are partly confidential, we need strip some details to minimum but still – [it should give you big picture](https://github.com/xxlsec/proteusdevice/wiki/Use-cases). 
 
 ## Multi-party protocol
 

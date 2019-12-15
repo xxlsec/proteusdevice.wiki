@@ -1,4 +1,4 @@
-# Use cases
+# Proteus device
 
 ![devices](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/proteusunits.png)
 
