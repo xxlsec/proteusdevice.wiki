@@ -26,6 +26,7 @@ Our customers and partners have identified following use cases where 'proteusdev
 * (COMSEC) encrypted messaging without metadata (MPP)
 * (COMSEC) communication systems with forensic security (MPP)
 * (UAV/SERVER) Swarm Cipher Unit (MPP)
+* (REDTEAM) dropbox
 
 ** (MPP) our proprietary multi-party protocol 
 
