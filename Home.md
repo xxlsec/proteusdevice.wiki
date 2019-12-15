@@ -19,6 +19,37 @@ We will expand visibility through our github account to use cases, where we expl
 
 Most of the use cases and solutions are based around our multi-party protocol, which provides some unique possibilities to authentication, integrity, confidentially and privacy. Between multiple parties.
 
+# Getting started with hardware
+
+![Console](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/proteusdevice-console-access.png)
+
+## Console access
+
+Proteusdevice comes with unclued display and you can solder console access to device easily. We recommended that you use some wirewrap wires to pads and some headers to feed serial cable to unit. You can keep this small header part between display and PCB when console access is not used.
+
+* [Headers](https://www.sparkfun.com/products/115)
+* USB 3V3 serial cable, eg. [TTL-232RG-VREG3V3-WE](https://www.ftdichip.com/Products/Cables/USBTTLSerial.htm)
+
+![Connectors](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/proteusdevice-connectors.png)
+
+## Ethernet port
+
+See [hardware pdf](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusHardware.pdf) for pin out if you like to make your own ethernet cable or order '#11050 ethernet cable' with your device.
+
+## uboot access
+
+With terminal (115200 bps) connected to console serial, you can intercept (with esc key in 2 second delay) or observe uboot (which is totally open) booting the device. 
+
+![leds](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/proteusdevice-leds.png)
+
+## LED's on device
+
+On [hardware pdf](https://github.com/xxlsec/proteusdevice/blob/master/pdf/ProteusHardware.pdf) you can see led's presented at bottom of device display. They aim to give user better understanding wired ethernet state, wifi status and charger status. There is one white led for user to use as notification (via Linux led subsystem). 
+
+## Haptic motor
+
+There is vibration motor on PCB and it's user controllable with GPIO access. 
+
 # Q&A
 
 **Q: “Is this in development still?”**
