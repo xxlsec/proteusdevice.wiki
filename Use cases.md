@@ -29,3 +29,19 @@ Our customers and partners have identified following use cases where 'proteusdev
 
 ** (MPP) our proprietary multi-party protocol 
 
+# What it takes
+
+![pilars](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/threepilars.png)
+
+Working in strategic cyber security domain, requires more than consumer platform and this is something we are addressing with 'proteusdevice' and products built on top of it. 
+
+# What it provides
+
+![fundamentals](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/fundamentals.png)
+
+When you do it right, you are able to create resilience to your product strategy.
+
+
+
+
+
