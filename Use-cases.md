@@ -14,7 +14,7 @@ Our customers and partners have identified following use cases where 'proteusdev
 * ZeroTrust 'authenticate everything' solutions [PDF (Forrester, 2010)](http://www.virtualstarmedia.com/downloads/Forrester_zero_trust_DNA.pdf)
 * 2FA authentication device / Hardware Security Module (HSM)
 * Medical and healthcare applications
-* [macsec](https://en.wikipedia.org/wiki/IEEE_802.1AE) keying device (MPP)
+* [macsec](https://en.wikipedia.org/wiki/IEEE_802.1AE) keying device (MPP). [MPP with macsec use case](https://github.com/xxlsec/iproute2/wiki)
 * MQTT/LORA message transport and control applications on IoT domain (MPP)
 * Secure tunneling device for ['post VPN'](https://www.eweek.com/networking/five-pillars-of-post-vpn-security) security (MPP) 
 * Multicast encryption (MPP)
