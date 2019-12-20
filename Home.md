@@ -53,6 +53,12 @@ On [hardware pdf](https://github.com/xxlsec/proteusdevice/blob/master/pdf/Proteu
 
 There is vibration motor on PCB and it's user controllable with GPIO access. 
 
+## Memory 
+
+![htop picture](https://raw.githubusercontent.com/wiki/xxlsec/proteusdevice/images/memory.png)
+
+Screenshot of htop running on freshly booted device with dropbear, systemd, network manager and weston up and running, taking 69 MB of RAM.
+
 # Q&A
 
 **Q: “Is this in development still?”**
